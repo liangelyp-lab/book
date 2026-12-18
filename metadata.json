@@ -1,0 +1,6 @@
+{
+  "name": "Álbum Vivo",
+  "description": "Editor interactivo de álbumes y recuerdos familiares con páginas de pergamino, fotos personalizables y música de fondo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

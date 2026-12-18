@@ -1,0 +1,835 @@
+<!DOCTYPE html><html lang="es" class="dark"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Editor de Álbum — Álbum Vivo</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="edd710a9addde21d===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'parchment': '#F3E6CE',
+        'parchment-edge': '#E3CFAF',
+        'on-parchment': '#2C1D11',
+        'on-parchment-muted': '#6B523E',
+        'tape': '#D9C39E',
+        'light-primary': '#6B0210',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#8B1E24',
+        'light-on-primary-container': '#FF9D99',
+        'light-secondary': '#825500',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FCBA57',
+        'light-on-secondary-container': '#724A00',
+        'light-tertiary': '#00383E',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#005158',
+        'light-on-tertiary-container': '#84C2CA',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#231A16',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E8D6D0',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1EB',
+        'light-surface-container': '#FCEAE3',
+        'light-surface-container-high': '#F7E5DE',
+        'light-surface-container-highest': '#F1DFD8',
+        'light-on-surface': '#231A16',
+        'light-surface-variant': '#FCDBD9',
+        'light-on-surface-variant': '#584140',
+        'light-outline': '#8B716F',
+        'light-outline-variant': '#DFBFBD',
+        'light-inverse-surface': '#392E2A',
+        'light-inverse-on-surface': '#FFEDE6',
+        'light-inverse-primary': '#FFB3B0',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB3B0',
+        'dark-on-primary': '#68000F',
+        'dark-primary-container': '#8B1E24',
+        'dark-on-primary-container': '#FF9D99',
+        'dark-secondary': '#FCBA57',
+        'dark-on-secondary': '#452B00',
+        'dark-secondary-container': '#9C6700',
+        'dark-on-secondary-container': '#FFF7F1',
+        'dark-tertiary': '#92D1D9',
+        'dark-on-tertiary': '#00363B',
+        'dark-tertiary-container': '#005158',
+        'dark-on-tertiary-container': '#84C2CA',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#1A120E',
+        'dark-on-background': '#F1DFD8',
+        'dark-surface': '#1A120E',
+        'dark-surface-dim': '#1A120E',
+        'dark-surface-bright': '#423732',
+        'dark-surface-container-lowest': '#140C09',
+        'dark-surface-container-low': '#231A16',
+        'dark-surface-container': '#271E19',
+        'dark-surface-container-high': '#322824',
+        'dark-surface-container-highest': '#3D332E',
+        'dark-on-surface': '#F1DFD8',
+        'dark-surface-variant': '#584140',
+        'dark-on-surface-variant': '#DFBFBD',
+        'dark-outline': '#A68A88',
+        'dark-outline-variant': '#584140',
+        'dark-inverse-surface': '#F1DFD8',
+        'dark-inverse-on-surface': '#392E2A',
+        'dark-inverse-primary': '#A93537',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'none': '0px',
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Caveat"', 'sans-serif'],
+        'headline': ['"Cormorant"', 'sans-serif'],
+        'script': ['"Caveat"', 'sans-serif'],
+        'title': ['"Varela Round"', 'sans-serif'],
+        'body': ['"Varela Round"', 'sans-serif'],
+        'label': ['"Varela Round"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '52px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '30px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-lg': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '600' }],
+        'script-md': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '500' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+        'surface-exit': '160ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Varela+Round&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+    .torn-paper {
+      clip-path: polygon(0% 4%, 6% 0%, 14% 5%, 23% 1%, 34% 4%, 45% 0%, 56% 5%, 68% 1%, 79% 4%, 90% 0%, 100% 3%, 99% 96%, 91% 100%, 80% 96%, 69% 100%, 57% 95%, 45% 100%, 33% 96%, 21% 100%, 10% 95%, 1% 99%);
+    }
+    .book-spine-shadow {
+      box-shadow: inset 18px 0 28px -18px rgba(44, 29, 17, 0.28);
+    }
+    .book-spine-shadow-left {
+      box-shadow: inset -18px 0 28px -18px rgba(44, 29, 17, 0.25);
+    }
+    .book-perspective {
+      perspective: 2000px;
+    }
+    .page-turn-surface {
+      transform-style: preserve-3d;
+      backface-visibility: hidden;
+    }
+    @keyframes flipForwardOut {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      100% { transform: rotateY(-88deg); opacity: 0.35; }
+    }
+    @keyframes flipForwardIn {
+      0% { transform: rotateY(88deg); opacity: 0.35; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    @keyframes flipBackwardOut {
+      0% { transform: rotateY(0deg); opacity: 1; }
+      100% { transform: rotateY(88deg); opacity: 0.35; }
+    }
+    @keyframes flipBackwardIn {
+      0% { transform: rotateY(-88deg); opacity: 0.35; }
+      100% { transform: rotateY(0deg); opacity: 1; }
+    }
+    .anim-flip-next-out {
+      transform-origin: left center;
+      animation: flipForwardOut 220ms cubic-bezier(0.3, 0, 1, 1) forwards;
+    }
+    .anim-flip-next-in {
+      transform-origin: right center;
+      animation: flipForwardIn 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    .anim-flip-prev-out {
+      transform-origin: right center;
+      animation: flipBackwardOut 220ms cubic-bezier(0.3, 0, 1, 1) forwards;
+    }
+    .anim-flip-prev-in {
+      transform-origin: left center;
+      animation: flipBackwardIn 260ms cubic-bezier(0.2, 0, 0, 1) forwards;
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .anim-flip-next-out, .anim-flip-next-in, .anim-flip-prev-out, .anim-flip-prev-in {
+        animation: none !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-dark-surface text-dark-on-surface antialiased selection:bg-dark-secondary selection:text-dark-on-secondary">
+
+  <div class="min-h-screen flex flex-col justify-between bg-dark-surface">
+
+    <!-- Top Studio Header -->
+    <header class="sticky top-0 z-30 bg-dark-surface-container-lowest/95 border-b border-dark-outline-variant px-gutter-md lg:px-gutter-lg py-gutter-sm">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-sm">
+
+        <!-- Brand & Editable Album Title -->
+        <div class="flex items-center gap-gutter-sm min-w-0">
+          <div class="w-10 h-10 rounded-full overflow-hidden border border-dark-secondary shrink-0 bg-dark-surface-container-high">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrACKSPNcj8qFvOq_4Bdfe3tU7uidJeBRI-59suKU8Jscdzjb662QL35ZAqsHRxX566xBnthIBZbUk1PUagB2nJH6vcm7qTm0tyS6RpIdpPFT4zIE0uxYUHvzGpXCpLLrwRNzC505xG0WzihjSF_ojXsALZXLs1CbiZOwpSFZE7fXn1QKVVnKkT1SOMhvLedPV0IsSsoNTt1uVhvdFYLU7OyLtPlLEjq4yrqHoBFWfyH9Rz01A" alt="Foto de perfil de BUGA" class="w-full h-full object-cover" data-stitch-original-src="7aaeb60770e90dc4===../../images/avatar_buga.jpg">
+          </div>
+          <div class="flex flex-col min-w-0">
+            <div class="flex items-center gap-gutter-xs">
+              <input id="album-title-input" type="text" value="Otra Navidad" aria-label="Título del álbum" class="bg-transparent border-0 p-0 font-headline text-headline-md text-dark-on-surface focus:ring-0 focus:outline-none w-40 sm:w-52 truncate">
+              <span class="material-symbols-outlined text-[16px] text-dark-on-surface-variant shrink-0" aria-hidden="true">edit</span>
+            </div>
+            <span class="font-label text-label-sm text-dark-on-surface-variant" data-design-text-token="label-sm">Álbum interactivo · Guardado</span>
+          </div>
+        </div>
+
+        <!-- Background Music Mini-Player -->
+        <div class="flex items-center gap-gutter-sm bg-dark-surface-container border border-dark-outline-variant rounded-full px-gutter-sm py-gutter-xs order-3 lg:order-2 w-full lg:w-auto justify-between lg:justify-start">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <button id="music-play-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Reproducir o pausar canción de fondo" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-dark-secondary text-dark-on-secondary hover:opacity-90 active:scale-95 transition-transform duration-state-change ease-state-change shrink-0">
+              <span id="music-play-icon" class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;">play_arrow</span>
+            </button>
+
+            <div class="flex flex-col min-w-0">
+              <div class="flex items-center gap-gutter-xs">
+                <span class="material-symbols-outlined text-[14px] text-dark-secondary shrink-0" aria-hidden="true">music_note</span>
+                <span id="current-track-name" class="font-label text-label-sm text-dark-on-surface truncate" data-design-text-token="label-sm">Otra Navidad — Acústica</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <div class="w-20 sm:w-28 h-1 rounded-full bg-dark-surface-container-highest overflow-hidden">
+                  <div id="music-progress-bar" class="h-full w-1/4 bg-dark-secondary rounded-full transition-transform duration-state-change"></div>
+                </div>
+                <span id="music-timer" class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0:24 / 3:12</span>
+              </div>
+            </div>
+          </div>
+
+          <button id="open-music-modal-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">library_music</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Cambiar</span>
+          </button>
+        </div>
+
+        <!-- Primary Share & Publish CTA -->
+        <div class="flex items-center gap-gutter-sm order-2 lg:order-3">
+          <button id="open-share-modal-btn" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="button" class="inline-flex items-center justify-center gap-gutter-sm px-gutter-md sm:px-gutter-lg py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary font-label text-label-lg hover:bg-light-primary active:scale-95 transition-transform duration-state-change ease-state-change focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-dark-secondary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">send</span>
+            <span data-design-text-token="label-lg">Enviar o publicar</span>
+          </button>
+        </div>
+
+      </div>
+    </header>
+
+    <!-- Main Scrapbook Canvas -->
+    <main class="flex-1 flex flex-col items-center justify-center px-gutter-md lg:px-gutter-xl py-gutter-lg">
+
+      <!-- Spread Navigation & Book Container -->
+      <div class="w-full max-w-6xl flex items-center justify-center gap-gutter-md">
+
+        <!-- Previous Spread (Desktop) -->
+        <button id="prev-spread-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Página anterior" class="hidden md:inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright active:scale-95 transition-colors duration-state-change shrink-0 disabled:opacity-30">
+          <span class="material-symbols-outlined text-[22px]">chevron_left</span>
+        </button>
+
+        <!-- Open 2-Page Album Spread -->
+        <section aria-label="Editor de páginas del álbum" class="w-full rounded-lg bg-parchment-edge p-gutter-xs sm:p-gutter-sm shadow-2xl border border-dark-outline-variant/40">
+          <div id="album-spread-grid" class="grid grid-cols-1 lg:grid-cols-2 rounded-md overflow-hidden border border-on-parchment-muted/20 book-perspective">
+
+            <!-- LEFT PAGE -->
+            <div id="left-page" class="page-turn-surface relative bg-parchment text-on-parchment p-gutter-lg sm:p-gutter-xl min-h-[460px] lg:min-h-[560px] flex flex-col justify-between gap-gutter-md book-spine-shadow-left border-b lg:border-b-0 lg:border-r border-on-parchment-muted/20">
+
+              <!-- Top Row: Tag + Postal Stamp -->
+              <div class="flex items-start justify-between gap-gutter-md">
+                <div class="flex flex-col gap-gutter-xs">
+                  <span id="left-page-badge" class="inline-block w-fit px-gutter-sm py-gutter-xs border border-on-parchment-muted/40 font-mono text-mono-sm text-on-parchment-muted uppercase tracking-wider" data-design-text-token="mono-sm">BUGA · EDICIÓN FAMILIAR</span>
+                  <input id="left-page-heading" type="text" value="Otra Navidad" aria-label="Título de la página izquierda" class="bg-transparent border-0 p-0 font-display text-display-lg-mobile lg:text-display-lg text-on-parchment focus:ring-0 focus:outline-none w-full">
+                </div>
+
+                <!-- Decorative Postal Stamp -->
+                <div id="sticker-stamp" class="shrink-0 opacity-75 select-none pointer-events-none" aria-hidden="true">
+                  <svg width="68" height="68" viewBox="0 0 68 68" fill="none" class="text-on-parchment-muted">
+                    <circle cx="34" cy="34" r="26" stroke="currentColor" stroke-width="1.5" stroke-dasharray="3 2"></circle>
+                    <circle cx="34" cy="34" r="19" stroke="currentColor" stroke-width="1"></circle>
+                    <path d="M12 28H24M10 34H22M12 40H24" stroke="currentColor" stroke-width="1.2" stroke-linecap="round"></path>
+                    <text x="34" y="37" text-anchor="middle" font-size="8" font-family="serif" fill="currentColor">DIC 2026</text>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Photo Slot 1 (Left Page) -->
+              <div class="flex items-end justify-between gap-gutter-md">
+                <div class="relative w-full max-w-[260px] mx-auto lg:mx-0 rotate-[-2deg] group">
+                  <!-- Masking Tape Top-Left & Top-Right -->
+                  <div class="absolute -top-2.5 left-4 w-12 h-4 bg-tape/90 rotate-[-12deg] z-10 shadow-sm"></div>
+                  <div class="absolute -top-2.5 right-4 w-12 h-4 bg-tape/90 rotate-[14deg] z-10 shadow-sm"></div>
+
+                  <div class="relative bg-light-surface-container-lowest p-gutter-xs pb-gutter-md shadow-md border border-on-parchment-muted/20">
+                    <div class="relative aspect-square overflow-hidden bg-parchment-edge">
+                      <img id="slot-img-0" src="https://lh3.googleusercontent.com/aida/ALJJyrClY9YApTTYBVzw77-3_7NwWWb20KFRI8EdeGH_dOXSLh8ryzvK0r-_n6cUJKxZfoh_qxHEhCD7lSM7Zw6csrJY-R-M7lftbZSy3XNRtAGXFcueDpPwXDrzSxh1qCedCbxuUsQSL16_hPtMEOv3sG1IhqWDKUC4pJjps-pdv0YKo0yNJYSA5teeEZtdY7UTfTFLR4I4X53Gm4xf0QlFur4gSQe7e1EasFAWrnuYF7deYvSEobU4XCV68g_m" alt="Foto personalizada en página izquierda" class="w-full h-full object-cover" data-stitch-original-src="806f7f1b8ee7771e===../../images/photo_child_santa.jpg">
+                      <label for="upload-slot-0" class="absolute inset-0 bg-dark-scrim/60 opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-state-change flex flex-col items-center justify-center gap-gutter-xs cursor-pointer text-light-on-primary">
+                        <span class="material-symbols-outlined text-[28px]">add_photo_alternate</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cambiar foto</span>
+                        <input id="upload-slot-0" type="file" accept="image/*" class="sr-only" data-slot="0">
+                      </label>
+                    </div>
+                    <div class="pt-gutter-xs flex items-center justify-between gap-gutter-xs">
+                      <input id="slot-caption-0" type="text" value="El primer regalo" aria-label="Pie de foto 1" class="bg-transparent border-0 p-0 font-script text-script-md text-on-parchment focus:ring-0 w-full">
+                      <label for="upload-slot-0" class="lg:hidden inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-parchment-edge text-on-parchment font-label text-label-sm cursor-pointer shrink-0">
+                        <span class="material-symbols-outlined text-[14px]">photo_camera</span>
+                        <span>Subir</span>
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Hand-drawn Christmas Tree Doodle -->
+                <div id="sticker-tree" class="hidden sm:block shrink-0 opacity-80 select-none pointer-events-none" aria-hidden="true">
+                  <svg width="86" height="118" viewBox="0 0 86 118" fill="none" class="text-on-parchment">
+                    <path d="M43 8L46 16L54 16L48 21L50 29L43 24L36 29L38 21L32 16L40 16L43 8Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"></path>
+                    <path d="M43 26L24 50H36L19 72H33L14 96H72L53 72H67L50 50H62L43 26Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"></path>
+                    <rect x="37" y="96" width="12" height="14" stroke="currentColor" stroke-width="1.8"></rect>
+                  </svg>
+                </div>
+              </div>
+
+              <!-- Page Number -->
+              <div class="flex items-center justify-between pt-gutter-xs">
+                <span id="left-page-num" class="font-mono text-mono-sm text-on-parchment-muted tabular-nums" data-design-text-token="mono-sm">PÁG. 01</span>
+                <label for="upload-slot-0" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-on-parchment-muted/30 text-on-parchment hover:bg-parchment-edge cursor-pointer transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload</span>
+                  <span class="font-label text-label-sm" data-design-text-token="label-sm">Subir foto aquí</span>
+                </label>
+              </div>
+            </div>
+
+            <!-- RIGHT PAGE -->
+            <div id="right-page" class="page-turn-surface relative bg-parchment text-on-parchment p-gutter-lg sm:p-gutter-xl min-h-[460px] lg:min-h-[560px] flex flex-col justify-between gap-gutter-md book-spine-shadow">
+
+              <!-- Photo Slot 2 (Top Right Page) -->
+              <div class="relative w-full rotate-[1deg] group">
+                <div class="absolute -top-2.5 left-8 w-14 h-4 bg-tape/90 rotate-[-6deg] z-10 shadow-sm"></div>
+                <div class="absolute -top-2.5 right-8 w-14 h-4 bg-tape/90 rotate-[8deg] z-10 shadow-sm"></div>
+
+                <div class="relative bg-light-surface-container-lowest p-gutter-xs shadow-md border border-on-parchment-muted/20">
+                  <div class="relative h-44 sm:h-48 overflow-hidden bg-parchment-edge">
+                    <img id="slot-img-1" src="https://lh3.googleusercontent.com/aida/ALJJyrCW1LwSmVpXNfLWqrfD6csh9YwzJYpRgfxIB_xrM0m4sGao0_I1cXcKRko-2JLGzdNoX5A98new4xTzWRI-kq0tiuNAjIlZDEogCVxxKq5WmFWr4dEY3w6Ywgk6LFWbzn7xQTXTZIRCBNyGbVZSaWfnXOtFhYRuu2ofGZgIGp5KxnJv8ZjiFG3kfR6WnAwjT7ZXG0qC0Pj91vNdbsEEPJX5PkKc6LcVMxL26Ydmb90SQ4rCF6FaxA14e2tAgdA" alt="Foto familiar en la cena" class="w-full h-full object-cover" data-stitch-original-src="d396884610963f5b===../../images/photo_family_dinner.jpg">
+                    <label for="upload-slot-1" class="absolute inset-0 bg-dark-scrim/60 opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-state-change flex flex-col items-center justify-center gap-gutter-xs cursor-pointer text-light-on-primary">
+                      <span class="material-symbols-outlined text-[28px]">add_photo_alternate</span>
+                      <span class="font-label text-label-sm" data-design-text-token="label-sm">Cambiar foto</span>
+                      <input id="upload-slot-1" type="file" accept="image/*" class="sr-only" data-slot="1">
+                    </label>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Torn-Paper Handwritten Note -->
+              <div class="bg-parchment-edge/70 torn-paper px-gutter-lg py-gutter-md shadow-sm">
+                <textarea id="right-page-note" rows="2" aria-label="Dedicatoria de la página" class="w-full bg-transparent border-0 p-0 font-script text-script-lg text-on-parchment text-center focus:ring-0 resize-none leading-snug">La familia reunida, la mesa y los regalos...</textarea>
+              </div>
+
+              <!-- Photo Slot 3 (Bottom Right Page) -->
+              <div class="flex items-end justify-between gap-gutter-md">
+                <div class="relative w-full max-w-[250px] rotate-[-1deg] group">
+                  <div class="absolute -top-2 left-5 w-12 h-3.5 bg-tape/90 rotate-[-10deg] z-10 shadow-sm"></div>
+                  <div class="relative bg-light-surface-container-lowest p-gutter-xs shadow-md border border-on-parchment-muted/20">
+                    <div class="relative h-32 sm:h-36 overflow-hidden bg-parchment-edge">
+                      <img id="slot-img-2" src="https://lh3.googleusercontent.com/aida/ALJJyrDufTImGDfV-7wRMwBZ6JXV9vP5BLpxVtqIOMNKvda9Pjc73vakEKKLVVInwNfCLWjWB9s2NYynMizQAh4zQkR8UbtMt4MuK3J3r_quiUmUjQAyLsRHZTNBNApFAz7bWb_B0ZsW1XHeBaY0gb-13GNkNXjc6q5IL_m-Ge9OMEnx446tN28YzxTimLdYGKHLbG7WxtjmH2uhQnR-LyfgqraEemUhwg6by94JjdQxxXuXpDkAUL45TkC7hv4" alt="Foto de regalos bajo el árbol" class="w-full h-full object-cover" data-stitch-original-src="10753844b2e106cb===../../images/photo_gifts_tree.jpg">
+                      <label for="upload-slot-2" class="absolute inset-0 bg-dark-scrim/60 opacity-0 group-hover:opacity-100 focus-within:opacity-100 transition-opacity duration-state-change flex flex-col items-center justify-center gap-gutter-xs cursor-pointer text-light-on-primary">
+                        <span class="material-symbols-outlined text-[24px]">add_photo_alternate</span>
+                        <span class="font-label text-label-sm" data-design-text-token="label-sm">Cambiar foto</span>
+                        <input id="upload-slot-2" type="file" accept="image/*" class="sr-only" data-slot="2">
+                      </label>
+                    </div>
+                  </div>
+                </div>
+
+                <div class="flex flex-col items-end gap-gutter-xs shrink-0">
+                  <label for="upload-slot-2" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full border border-on-parchment-muted/30 text-on-parchment hover:bg-parchment-edge cursor-pointer transition-colors duration-state-change">
+                    <span class="material-symbols-outlined text-[16px]" aria-hidden="true">upload</span>
+                    <span class="font-label text-label-sm" data-design-text-token="label-sm">Subir foto</span>
+                  </label>
+                  <span id="right-page-num" class="font-mono text-mono-sm text-on-parchment-muted tabular-nums" data-design-text-token="mono-sm">PÁG. 02</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- Next Spread (Desktop) -->
+        <button id="next-spread-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Página siguiente" class="hidden md:inline-flex items-center justify-center w-11 h-11 rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright active:scale-95 transition-colors duration-state-change shrink-0 disabled:opacity-30">
+          <span class="material-symbols-outlined text-[22px]">chevron_right</span>
+        </button>
+
+      </div>
+
+    </main>
+
+    <!-- Bottom Page Filmstrip & Customization Dock -->
+    <footer class="bg-dark-surface-container-lowest/95 border-t border-dark-outline-variant px-gutter-md lg:px-gutter-lg py-gutter-sm">
+      <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-between gap-gutter-md">
+
+        <!-- Page Spread Selector + Add Page -->
+        <div class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs sm:pb-0" id="spread-tabs">
+          <button type="button" data-spread-index="0" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="spread-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-secondary text-dark-on-secondary border border-dark-secondary transition-colors duration-state-change shrink-0">
+            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Págs. 1–2</span>
+          </button>
+          <button type="button" data-spread-index="1" data-component-id="chip-action" data-component-type="chip" data-component-variant="action" aria-pressed="false" class="spread-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright transition-colors duration-state-change shrink-0">
+            <span class="font-label text-label-sm tabular-nums" data-design-text-token="label-sm">Págs. 3–4</span>
+          </button>
+          <button id="add-spread-btn" data-component-id="chip-with-icon" data-component-type="chip" data-component-variant="with-icon" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container text-dark-on-surface border border-dashed border-dark-outline hover:bg-dark-surface-container-high transition-colors duration-state-change shrink-0">
+            <span class="material-symbols-outlined text-[16px] text-dark-secondary" aria-hidden="true">add</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Añadir página</span>
+          </button>
+        </div>
+
+        <!-- Sticker & Paper Quick Toggles -->
+        <div class="flex items-center gap-gutter-sm flex-wrap">
+          <button id="toggle-stamp-btn" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[15px] text-dark-secondary" aria-hidden="true">approval</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Sello postal</span>
+          </button>
+          <button id="toggle-tree-btn" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" type="button" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-secondary transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[15px] text-dark-secondary" aria-hidden="true">park</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Ilustración</span>
+          </button>
+        </div>
+
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- MODAL 1: Share with Loved Ones & Publish to Social Media -->
+  <dialog id="share-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="share-modal-title" aria-describedby="share-modal-desc" class="rounded-lg bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface p-gutter-lg max-w-lg w-full shadow-2xl backdrop:bg-dark-scrim/75">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 id="share-modal-title" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Enviar o publicar álbum</h2>
+        <p id="share-modal-desc" class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Comparte tus recuerdos con música de fondo incluida.</p>
+      </div>
+      <button id="close-share-modal-btn" type="button" aria-label="Cerrar ventana" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-bright">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+
+    <div class="flex flex-col gap-gutter-md mb-gutter-lg">
+      <!-- Send to Loved Ones -->
+      <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">favorite</span>
+          <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Enviar a seres queridos</h3>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <input id="share-link-input" type="text" readonly value="https://albumvivo.app/recuerdo/otra-navidad-2026" aria-label="Enlace privado del álbum" class="flex-1 rounded-md bg-dark-surface-container-highest border border-dark-outline-variant px-gutter-sm py-gutter-xs font-mono text-mono-sm text-dark-on-surface focus:ring-dark-secondary">
+          <button id="copy-link-btn" type="button" class="px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary font-label text-label-sm hover:bg-light-primary shrink-0">
+            <span id="copy-link-label" data-design-text-token="label-sm">Copiar enlace</span>
+          </button>
+        </div>
+        <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+          <button type="button" class="social-action-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright">
+            <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">chat</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">WhatsApp</span>
+          </button>
+          <button type="button" class="social-action-btn inline-flex items-center justify-center gap-gutter-xs px-gutter-md py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright">
+            <span class="material-symbols-outlined text-[18px] text-dark-secondary" aria-hidden="true">mail</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Correo electrónico</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Publish to Social Media -->
+      <div class="rounded-md bg-dark-surface-container-low border border-dark-outline-variant p-gutter-md flex flex-col gap-gutter-sm">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">public</span>
+          <h3 class="font-title text-title-md text-dark-on-surface" data-design-text-token="title-md">Publicar en redes sociales</h3>
+        </div>
+        <div class="grid grid-cols-3 gap-gutter-sm">
+          <button type="button" class="social-action-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-high border border-dark-outline-variant hover:border-dark-secondary">
+            <span class="material-symbols-outlined text-[22px] text-dark-secondary" aria-hidden="true">photo_camera</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Instagram</span>
+          </button>
+          <button type="button" class="social-action-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-high border border-dark-outline-variant hover:border-dark-secondary">
+            <span class="material-symbols-outlined text-[22px] text-dark-secondary" aria-hidden="true">thumb_up</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Facebook</span>
+          </button>
+          <button type="button" class="social-action-btn flex flex-col items-center gap-gutter-xs p-gutter-sm rounded-md bg-dark-surface-container-high border border-dark-outline-variant hover:border-dark-secondary">
+            <span class="material-symbols-outlined text-[22px] text-dark-secondary" aria-hidden="true">movie</span>
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">TikTok</span>
+          </button>
+        </div>
+      </div>
+
+      <p id="share-feedback" class="font-label text-label-sm text-dark-secondary text-center hidden" data-design-text-token="label-sm"></p>
+    </div>
+
+    <footer class="flex items-center justify-end gap-gutter-sm">
+      <button id="done-share-modal-btn" type="button" class="px-gutter-lg py-gutter-sm rounded-full bg-dark-surface-container-high text-dark-on-surface font-label text-label-lg hover:bg-dark-surface-bright">
+        <span data-design-text-token="label-lg">Listo</span>
+      </button>
+    </footer>
+  </dialog>
+
+  <!-- MODAL 2: Choose or Upload Background Song -->
+  <dialog id="music-modal" data-component-id="modal-standard" data-component-type="modal" data-component-variant="standard" aria-labelledby="music-modal-title" class="rounded-lg bg-dark-surface-container border border-dark-outline-variant text-dark-on-surface p-gutter-lg max-w-md w-full shadow-2xl backdrop:bg-dark-scrim/75">
+    <header class="flex items-start justify-between gap-gutter-md mb-gutter-md">
+      <div class="flex flex-col gap-gutter-xs">
+        <h2 id="music-modal-title" class="font-headline text-headline-md text-dark-on-surface" data-design-text-token="headline-md">Canción de fondo</h2>
+        <p class="font-body text-body-md text-dark-on-surface-variant" data-design-text-token="body-md">Elige una melodía o sube tu propio archivo de audio.</p>
+      </div>
+      <button id="close-music-modal-btn" type="button" aria-label="Cerrar selector de música" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-dark-surface-container-high text-dark-on-surface hover:bg-dark-surface-bright">
+        <span class="material-symbols-outlined text-[20px]">close</span>
+      </button>
+    </header>
+
+    <div class="flex flex-col gap-gutter-sm mb-gutter-lg">
+      <button type="button" data-track="Otra Navidad — Acústica" data-duration="3:12" class="track-option flex items-center justify-between p-gutter-sm rounded-md bg-dark-surface-container-high border border-dark-secondary text-left">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">music_note</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Otra Navidad — Acústica</span>
+        </div>
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">3:12</span>
+      </button>
+
+      <button type="button" data-track="Noche de Luces — Piano" data-duration="2:48" class="track-option flex items-center justify-between p-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-secondary text-left">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant" aria-hidden="true">piano</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Noche de Luces — Piano</span>
+        </div>
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">2:48</span>
+      </button>
+
+      <button type="button" data-track="Brindis en Familia — Guitarra" data-duration="3:35" class="track-option flex items-center justify-between p-gutter-sm rounded-md bg-dark-surface-container-low border border-dark-outline-variant hover:border-dark-secondary text-left">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-[20px] text-dark-on-surface-variant" aria-hidden="true">queue_music</span>
+          <span class="font-label text-label-lg" data-design-text-token="label-lg">Brindis en Familia — Guitarra</span>
+        </div>
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant tabular-nums">3:35</span>
+      </button>
+
+      <label for="upload-audio-input" class="mt-gutter-xs flex items-center justify-center gap-gutter-sm p-gutter-sm rounded-md border border-dashed border-dark-outline hover:border-dark-secondary cursor-pointer bg-dark-surface-container-lowest">
+        <span class="material-symbols-outlined text-[20px] text-dark-secondary" aria-hidden="true">audio_file</span>
+        <span class="font-label text-label-lg text-dark-on-surface" data-design-text-token="label-lg">Subir mi canción (MP3 / WAV)</span>
+        <input id="upload-audio-input" type="file" accept="audio/*" class="sr-only">
+      </label>
+    </div>
+  </dialog>
+
+  <audio id="custom-audio-el" class="hidden"></audio>
+
+  <script data-stitch-original-script="806f7f1b8ee7771e===../../images/photo_child_santa.jpg|||d396884610963f5b===../../images/photo_family_dinner.jpg|||10753844b2e106cb===../../images/photo_gifts_tree.jpg|||fc514061c77e6d5f===../../images/photo_toast_lights.jpg|||10753844b2e106cb===../../images/photo_gifts_tree.jpg|||d396884610963f5b===../../images/photo_family_dinner.jpg|||fc514061c77e6d5f===../../images/photo_toast_lights.jpg|||d396884610963f5b===../../images/photo_family_dinner.jpg|||10753844b2e106cb===../../images/photo_gifts_tree.jpg">
+    (function () {
+      // Spreads state
+      var spreads = [
+        {
+          leftBadge: 'BUGA · EDICIÓN FAMILIAR',
+          leftHeading: 'Otra Navidad',
+          leftNum: 'PÁG. 01',
+          rightNum: 'PÁG. 02',
+          note: 'La familia reunida, la mesa y los regalos...',
+          slots: [
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrClY9YApTTYBVzw77-3_7NwWWb20KFRI8EdeGH_dOXSLh8ryzvK0r-_n6cUJKxZfoh_qxHEhCD7lSM7Zw6csrJY-R-M7lftbZSy3XNRtAGXFcueDpPwXDrzSxh1qCedCbxuUsQSL16_hPtMEOv3sG1IhqWDKUC4pJjps-pdv0YKo0yNJYSA5teeEZtdY7UTfTFLR4I4X53Gm4xf0QlFur4gSQe7e1EasFAWrnuYF7deYvSEobU4XCV68g_m', caption: 'El primer regalo' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCW1LwSmVpXNfLWqrfD6csh9YwzJYpRgfxIB_xrM0m4sGao0_I1cXcKRko-2JLGzdNoX5A98new4xTzWRI-kq0tiuNAjIlZDEogCVxxKq5WmFWr4dEY3w6Ywgk6LFWbzn7xQTXTZIRCBNyGbVZSaWfnXOtFhYRuu2ofGZgIGp5KxnJv8ZjiFG3kfR6WnAwjT7ZXG0qC0Pj91vNdbsEEPJX5PkKc6LcVMxL26Ydmb90SQ4rCF6FaxA14e2tAgdA', caption: 'Cena en familia' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDufTImGDfV-7wRMwBZ6JXV9vP5BLpxVtqIOMNKvda9Pjc73vakEKKLVVInwNfCLWjWB9s2NYynMizQAh4zQkR8UbtMt4MuK3J3r_quiUmUjQAyLsRHZTNBNApFAz7bWb_B0ZsW1XHeBaY0gb-13GNkNXjc6q5IL_m-Ge9OMEnx446tN28YzxTimLdYGKHLbG7WxtjmH2uhQnR-LyfgqraEemUhwg6by94JjdQxxXuXpDkAUL45TkC7hv4', caption: 'Bajo el árbol' }
+          ]
+        },
+        {
+          leftBadge: 'RECUERDOS · BRINDIS',
+          leftHeading: 'Noche de Luces',
+          leftNum: 'PÁG. 03',
+          rightNum: 'PÁG. 04',
+          note: 'Que nunca falten las risas ni la música en casa.',
+          slots: [
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdUfskNCBa90eE7TCALowLBNxFJcq96nS3HS7YEaWvOnNHIq8lhSA_xOojU_eGcgAUcpJDPV1irXDU3dQLBqb6Fdo-HFFVQSlt9wX2xi62KQ_9v1xrsHagUzGTCaCw4vQw7DFvBkCJaWHzyourgAPLWyn3cZZB6j6mpfg-d8RhmXk1oWp-2G_uDVT1JW1EuiwBCB9ZFuBEH-Mp4ZDFIesfVD2s-BI0DPbGbQhnOypyAl1iG9eSP-RAoLPNtw', caption: 'El brindis de medianoche' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDufTImGDfV-7wRMwBZ6JXV9vP5BLpxVtqIOMNKvda9Pjc73vakEKKLVVInwNfCLWjWB9s2NYynMizQAh4zQkR8UbtMt4MuK3J3r_quiUmUjQAyLsRHZTNBNApFAz7bWb_B0ZsW1XHeBaY0gb-13GNkNXjc6q5IL_m-Ge9OMEnx446tN28YzxTimLdYGKHLbG7WxtjmH2uhQnR-LyfgqraEemUhwg6by94JjdQxxXuXpDkAUL45TkC7hv4', caption: 'Detalles con cariño' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCW1LwSmVpXNfLWqrfD6csh9YwzJYpRgfxIB_xrM0m4sGao0_I1cXcKRko-2JLGzdNoX5A98new4xTzWRI-kq0tiuNAjIlZDEogCVxxKq5WmFWr4dEY3w6Ywgk6LFWbzn7xQTXTZIRCBNyGbVZSaWfnXOtFhYRuu2ofGZgIGp5KxnJv8ZjiFG3kfR6WnAwjT7ZXG0qC0Pj91vNdbsEEPJX5PkKc6LcVMxL26Ydmb90SQ4rCF6FaxA14e2tAgdA', caption: 'Sobremesa eterna' }
+          ]
+        }
+      ];
+
+      var currentSpread = 0;
+      var isFlipping = false;
+      var leftPageEl = document.getElementById('left-page');
+      var rightPageEl = document.getElementById('right-page');
+
+      function renderSpread(idx) {
+        currentSpread = idx;
+        var s = spreads[idx];
+        document.getElementById('left-page-badge').textContent = s.leftBadge;
+        document.getElementById('left-page-heading').value = s.leftHeading;
+        document.getElementById('left-page-num').textContent = s.leftNum;
+        document.getElementById('right-page-num').textContent = s.rightNum;
+        document.getElementById('right-page-note').value = s.note;
+
+        for (var i = 0; i < 3; i++) {
+          document.getElementById('slot-img-' + i).src = s.slots[i].img;
+        }
+        document.getElementById('slot-caption-0').value = s.slots[0].caption;
+
+        document.getElementById('prev-spread-btn').disabled = idx === 0;
+        document.getElementById('next-spread-btn').disabled = idx === spreads.length - 1;
+
+        var tabs = document.querySelectorAll('.spread-tab');
+        tabs.forEach(function (tab, tIdx) {
+          var active = tIdx === idx;
+          tab.setAttribute('aria-pressed', active ? 'true' : 'false');
+          if (active) {
+            tab.className = 'spread-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-secondary text-dark-on-secondary border border-dark-secondary transition-colors duration-state-change shrink-0';
+          } else {
+            tab.className = 'spread-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright transition-colors duration-state-change shrink-0';
+          }
+        });
+      }
+
+      function flipToSpread(targetIdx) {
+        if (isFlipping || targetIdx === currentSpread || targetIdx < 0 || targetIdx >= spreads.length) return;
+        isFlipping = true;
+        var goingForward = targetIdx > currentSpread;
+        var turningPage = goingForward ? rightPageEl : leftPageEl;
+        var arrivingPage = goingForward ? leftPageEl : rightPageEl;
+        var outClass = goingForward ? 'anim-flip-next-out' : 'anim-flip-prev-out';
+        var inClass = goingForward ? 'anim-flip-next-in' : 'anim-flip-prev-in';
+
+        turningPage.classList.add(outClass);
+
+        setTimeout(function () {
+          turningPage.classList.remove(outClass);
+          renderSpread(targetIdx);
+          arrivingPage.classList.add(inClass);
+
+          setTimeout(function () {
+            arrivingPage.classList.remove(inClass);
+            isFlipping = false;
+          }, 260);
+        }, 210);
+      }
+
+      // Photo uploads per slot
+      document.querySelectorAll('input[type="file"][data-slot]').forEach(function (input) {
+        input.addEventListener('change', function (e) {
+          var file = e.target.files && e.target.files[0];
+          if (!file) return;
+          var slotIdx = parseInt(input.getAttribute('data-slot'), 10);
+          var url = URL.createObjectURL(file);
+          spreads[currentSpread].slots[slotIdx].img = url;
+          document.getElementById('slot-img-' + slotIdx).src = url;
+        });
+      });
+
+      // Save inline edits to current spread
+      document.getElementById('left-page-heading').addEventListener('input', function (e) {
+        spreads[currentSpread].leftHeading = e.target.value;
+      });
+      document.getElementById('right-page-note').addEventListener('input', function (e) {
+        spreads[currentSpread].note = e.target.value;
+      });
+      document.getElementById('slot-caption-0').addEventListener('input', function (e) {
+        spreads[currentSpread].slots[0].caption = e.target.value;
+      });
+
+      // Spread navigation with animated page flip
+      document.getElementById('prev-spread-btn').addEventListener('click', function () {
+        if (currentSpread > 0) flipToSpread(currentSpread - 1);
+      });
+      document.getElementById('next-spread-btn').addEventListener('click', function () {
+        if (currentSpread < spreads.length - 1) flipToSpread(currentSpread + 1);
+      });
+
+      document.getElementById('spread-tabs').addEventListener('click', function (e) {
+        var btn = e.target.closest('.spread-tab');
+        if (!btn) return;
+        var idx = parseInt(btn.getAttribute('data-spread-index'), 10);
+        flipToSpread(idx);
+      });
+
+      // Add new spread
+      document.getElementById('add-spread-btn').addEventListener('click', function () {
+        var newIdx = spreads.length;
+        var p1 = String(newIdx * 2 + 1).padStart(2, '0');
+        var p2 = String(newIdx * 2 + 2).padStart(2, '0');
+        spreads.push({
+          leftBadge: 'NUEVA PÁGINA',
+          leftHeading: 'Nuestros momentos',
+          leftNum: 'PÁG. ' + p1,
+          rightNum: 'PÁG. ' + p2,
+          note: 'Escribe aquí tu dedicatoria...',
+          slots: [
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCdUfskNCBa90eE7TCALowLBNxFJcq96nS3HS7YEaWvOnNHIq8lhSA_xOojU_eGcgAUcpJDPV1irXDU3dQLBqb6Fdo-HFFVQSlt9wX2xi62KQ_9v1xrsHagUzGTCaCw4vQw7DFvBkCJaWHzyourgAPLWyn3cZZB6j6mpfg-d8RhmXk1oWp-2G_uDVT1JW1EuiwBCB9ZFuBEH-Mp4ZDFIesfVD2s-BI0DPbGbQhnOypyAl1iG9eSP-RAoLPNtw', caption: 'Sube tu foto' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrCW1LwSmVpXNfLWqrfD6csh9YwzJYpRgfxIB_xrM0m4sGao0_I1cXcKRko-2JLGzdNoX5A98new4xTzWRI-kq0tiuNAjIlZDEogCVxxKq5WmFWr4dEY3w6Ywgk6LFWbzn7xQTXTZIRCBNyGbVZSaWfnXOtFhYRuu2ofGZgIGp5KxnJv8ZjiFG3kfR6WnAwjT7ZXG0qC0Pj91vNdbsEEPJX5PkKc6LcVMxL26Ydmb90SQ4rCF6FaxA14e2tAgdA', caption: 'Sube tu foto' },
+            { img: 'https://lh3.googleusercontent.com/aida/ALJJyrDufTImGDfV-7wRMwBZ6JXV9vP5BLpxVtqIOMNKvda9Pjc73vakEKKLVVInwNfCLWjWB9s2NYynMizQAh4zQkR8UbtMt4MuK3J3r_quiUmUjQAyLsRHZTNBNApFAz7bWb_B0ZsW1XHeBaY0gb-13GNkNXjc6q5IL_m-Ge9OMEnx446tN28YzxTimLdYGKHLbG7WxtjmH2uhQnR-LyfgqraEemUhwg6by94JjdQxxXuXpDkAUL45TkC7hv4', caption: 'Sube tu foto' }
+          ]
+        });
+
+        var newTab = document.createElement('button');
+        newTab.type = 'button';
+        newTab.setAttribute('data-spread-index', String(newIdx));
+        newTab.setAttribute('aria-pressed', 'false');
+        newTab.className = 'spread-tab inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-dark-surface-container-high text-dark-on-surface border border-dark-outline-variant hover:bg-dark-surface-bright transition-colors duration-state-change shrink-0';
+        newTab.innerHTML = '<span class="font-label text-label-sm tabular-nums">Págs. ' + (newIdx * 2 + 1) + '–' + (newIdx * 2 + 2) + '</span>';
+        var addBtn = document.getElementById('add-spread-btn');
+        addBtn.parentNode.insertBefore(newTab, addBtn);
+        flipToSpread(newIdx);
+      });
+
+      // Sticker toggles
+      document.getElementById('toggle-stamp-btn').addEventListener('click', function () {
+        var el = document.getElementById('sticker-stamp');
+        var pressed = this.getAttribute('aria-pressed') === 'true';
+        this.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        el.classList.toggle('hidden', pressed);
+        this.classList.toggle('border-dark-secondary', !pressed);
+        this.classList.toggle('border-dark-outline-variant', pressed);
+      });
+
+      document.getElementById('toggle-tree-btn').addEventListener('click', function () {
+        var el = document.getElementById('sticker-tree');
+        var pressed = this.getAttribute('aria-pressed') === 'true';
+        this.setAttribute('aria-pressed', pressed ? 'false' : 'true');
+        el.classList.toggle('sm:block', !pressed);
+        this.classList.toggle('border-dark-secondary', !pressed);
+        this.classList.toggle('border-dark-outline-variant', pressed);
+      });
+
+      // Music player
+      var isPlaying = false;
+      var audioEl = document.getElementById('custom-audio-el');
+      var playBtn = document.getElementById('music-play-btn');
+      var playIcon = document.getElementById('music-play-icon');
+
+      playBtn.addEventListener('click', function () {
+        isPlaying = !isPlaying;
+        playIcon.textContent = isPlaying ? 'pause' : 'play_arrow';
+        if (audioEl.src) {
+          if (isPlaying) { audioEl.play().catch(function () {}); } else { audioEl.pause(); }
+        }
+      });
+
+      // Music modal
+      var musicModal = document.getElementById('music-modal');
+      document.getElementById('open-music-modal-btn').addEventListener('click', function () {
+        musicModal.showModal();
+      });
+      document.getElementById('close-music-modal-btn').addEventListener('click', function () {
+        musicModal.close();
+      });
+
+      document.querySelectorAll('.track-option').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var name = btn.getAttribute('data-track');
+          var dur = btn.getAttribute('data-duration');
+          document.getElementById('current-track-name').textContent = name;
+          document.getElementById('music-timer').textContent = '0:00 / ' + dur;
+          audioEl.removeAttribute('src');
+          musicModal.close();
+        });
+      });
+
+      document.getElementById('upload-audio-input').addEventListener('change', function (e) {
+        var file = e.target.files && e.target.files[0];
+        if (!file) return;
+        audioEl.src = URL.createObjectURL(file);
+        document.getElementById('current-track-name').textContent = file.name.replace(/\.[^/.]+$/, '');
+        isPlaying = true;
+        playIcon.textContent = 'pause';
+        audioEl.play().catch(function () {});
+        musicModal.close();
+      });
+
+      // Share modal
+      var shareModal = document.getElementById('share-modal');
+      document.getElementById('open-share-modal-btn').addEventListener('click', function () {
+        shareModal.showModal();
+      });
+      document.getElementById('close-share-modal-btn').addEventListener('click', function () {
+        shareModal.close();
+      });
+      document.getElementById('done-share-modal-btn').addEventListener('click', function () {
+        shareModal.close();
+      });
+
+      document.getElementById('copy-link-btn').addEventListener('click', function () {
+        var input = document.getElementById('share-link-input');
+        input.select();
+        if (navigator.clipboard) {
+          navigator.clipboard.writeText(input.value).catch(function () {});
+        }
+        var label = document.getElementById('copy-link-label');
+        label.textContent = '¡Copiado!';
+        setTimeout(function () { label.textContent = 'Copiar enlace'; }, 2000);
+      });
+
+      document.querySelectorAll('.social-action-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var fb = document.getElementById('share-feedback');
+          fb.textContent = 'Vista previa lista para compartir con tu canción de fondo.';
+          fb.classList.remove('hidden');
+        });
+      });
+
+      renderSpread(0);
+    })();
+  </script>
+
+
+
+</body></html>
